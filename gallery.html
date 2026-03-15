@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+<style>
+    body {
+        background-color: antiquewhite;
+    }
+button {
+     font-family:'Times New Roman', Times, serif;
+      background-color: aquamarine;
+      font-size: 50px;
+      color: red;
+}
+p {font-family: monospace;
+    color: blue;
+    font-style: italic;
+    font-size: 25px;
+}
+</style>
+    </head>
+
+    <body>
+        <p>The pictures of our school</p>
+        <section>
+            <img class="hh" src="aa.avif" style="height: 500px; width: 920px;">
+            <img class="hh" src="bb.jpg" style="height: 500px; width: 920px;">
+            <img class="hh" src="cc.jpg" style="height: 500px; width: 920px;">
+            <img class="hh" src="sddddddd.jpg" style="height: 500px; width: 920px;">
+        </section>
+        <h1>Our Admin:</h1>
+
+        <a href="principal.html"><button>Adminstrator</button></a>
+           
+        <script>
+            var KK = 0;
+            carousel()
+            function carousel() {
+                var i;
+                var x = document.getElementsByClassName("hh");
+                for(i = 0; i < x.length; i++) {
+                    x[i].style.display = "none";
+                }
+                KK++;
+                if(KK > x.length) { KK = 1 }
+                x[KK - 1].style.display = "block";
+                setTimeout(carousel, 2000);
+
+
+            }
+        </script>
+    </body>
+</html>

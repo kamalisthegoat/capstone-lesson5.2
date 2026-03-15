@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="footer">
+        <p>@copy all right reserved by Kamal</p>
+    </div>
+    <div class="navig">
+        <a class="active" href="#">Home</a>
+        <a href="about.html">About</a>
+        <a href="events.html">Events</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+<h1>S.V.V.N School</h1>
+<p>This is the our school in which we have about 1000 students and a lot of teachers and classes we have 2 buildings, 1
+    for school students and other for college students.We conduct many events and we have exams realted to some things.
+</p>
+<h2>some pictures of S.V.V.N school</h2>
+<section>
+    <img class="hh" src="aa.avif" style="height: 300px; width: 920px;">
+    <img class="hh" src="bb.jpg" style="height: 300px; width: 920px;">
+    <img class="hh" src="cc.jpg" style="height: 300px; width: 920px;">
+    <img class="hh" src="sddddddd.jpg" style="height: 300px; width: 920px;">
+
+
+</section>
+<script>
+    var KK = 0;
+    carousel()
+    function carousel() {
+        var i;
+        var x = document.getElementsByClassName("hh");
+        for (i = 0; i < x.length; i++) {
+            x[i].style.display = "none";
+        }
+        KK++;
+        if (KK > x.length) { KK = 1 }
+        x[KK - 1].style.display = "block";
+        setTimeout(carousel, 2000);
+    }
+</script>
+<p>We have some special classes for the class 7TH, 8TH, and 9TH called integrated class in which they can learn about
+    NEET and JEE from early ages to make it easy for them in the future</p>
+
+</body>
+</html>

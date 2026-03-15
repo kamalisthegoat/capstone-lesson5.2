@@ -1,0 +1,54 @@
+.footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+body {
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.navig {
+    background-color: aqua;
+    text-decoration: yellowgreen;
+    font-size: medium;
+}
+
+.navig a:hover {
+    background-color: cyan;
+    color: black;
+}
+
+.navig a {
+    background-color: lightcoral;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    color: blue;
+}
+h1 {
+    text-align: center;
+    font-style: italic;
+    color: red;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+p {
+    font-family: monospace;
+    color: blue;
+    font-style: italic;
+    font-size: large;
+}
+
+h2 {
+    text-align: center;
+    font-style: italic;
+    color: red;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+

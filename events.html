@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<style>
+    body {
+        background-color: antiquewhite;
+    }
+    p {font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: blue;
+    font-style: italic;
+    font-size: 20px;
+}
+</style>
+<body>
+    <h3><p>In this school theres a lot of events including games, art, trips or picnics, etc and many are participting in it or joining in it. We give awards, medals for the winning students in the events which are useful for them.</p></h3>
+    <section>
+        <img class="hh" src="sddddddd.jpg" style="height: 300px; width: 1280px;">
+        <img class="hh" src="b.jpg" style="height: 300px; width: 1280px;">
+        <img class="hh" src="c.jpg" style="height: 300px; width: 1280px;">
+    </section>
+
+    <script>
+        var KK = 0;
+        carousel()
+        function carousel() {
+            var i;
+            var x = document.getElementsByClassName("hh");
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+            }
+            KK++;
+            if (KK > x.length) { KK = 1 }
+            x[KK - 1].style.display = "block";
+            setTimeout(carousel, 2000);
+
+
+        }
+
+    </script>
+</body>
+
+</html>
